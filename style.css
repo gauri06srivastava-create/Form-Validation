@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #0a1f44, #001f54);
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    box-shadow: 0 0 20px #b1c0d7;
+    text-align: center;
+    padding-bottom: 80px;
+    margin: 0 auto;
+    width: 600px;
+}
+
+.box h1{
+    color: #fff;
+    text-align: center;
+    margin-top: 130px;
+    font-size: 60px;
+}
+
+.signup p{
+    position: relative;
+    color: #fff;
+    padding: 25px;
+    font-size: 35px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.signup p input{
+    width: 100%;
+    font-size: 20px;
+    padding: 15px 50px 15px 15px;
+    color: #000;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.signup p i{
+    position: absolute;
+    right: 40px;
+     top: 78px;
+    font-size: 24px;
+}
+
+.fa-check{
+    color: green;
+    position: relative;
+}
+
+.fa-xmark{
+    color: red;
+}
+
+.signup span{
+    color: rgb(45, 183, 45);
+    font-size: 20px;
+}
+
+.signup p input[type="submit"]{
+    color: rgb(187, 186, 201);
+    background-color: #085ae7;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+    text-align: center;
+    padding: 30px 180px;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.signup p input[type="submit"]:hover{
+    background-color: #3968ba;
+}
+
+.signup-footer p{
+    text-align: center;
+    font-weight: 40;
+    font-size: 25px;
+}
+
+.signup footer a{
+    text-decoration: none;
+}
+
+.signup footer p a:hover{
+    text-decoration: underline;
+}
